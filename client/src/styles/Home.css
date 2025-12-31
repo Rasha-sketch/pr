@@ -1,0 +1,126 @@
+/* ======= Page Background ======= */
+.home-wrapper {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #eef2ff, #dbeafe);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  animation: fadeIn 1s ease;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ======= Card Section ======= */
+.home-card {
+  background: white;
+  width: 100%;
+  max-width: 700px;
+  padding: 50px 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  text-align: center;
+  animation: slideUp 0.8s ease;
+}
+
+/* Slide animation */
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ======= Main Title ======= */
+.home-title {
+  font-size: 40px;
+  font-weight: 800;
+  margin-bottom: 20px;
+  color: #1e3a8a;
+}
+
+.home-subtitle {
+  font-size: 18px;
+  color: #4b5563;
+  margin-bottom: 35px;
+}
+
+/* ======= Input Styling ======= */
+.home-input {
+  width: 65%;
+  padding: 14px;
+  border: 2px solid #93c5fd;
+  border-radius: 12px;
+  outline: none;
+  margin-right: 10px;
+  font-size: 16px;
+  transition: 0.3s ease;
+}
+
+.home-input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.2);
+}
+
+/* ======= Button Styling ======= */
+.home-btn {
+  padding: 14px 28px;
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.home-btn:hover {
+  transform: translateY(-3px);
+  background: linear-gradient(135deg, #1e40af, #3b82f6);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.home-btn:active {
+  transform: scale(0.97);
+}
+
+/* ======= Demo Text ======= */
+.demo-text {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #475569;
+}
+
+.demo-text a {
+  color: #2563eb;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.demo-text a:hover {
+  text-decoration: underline;
+}
+
+/* ======= Mobile Responsive ======= */
+@media (max-width: 600px) {
+  .home-card {
+    padding: 35px 25px;
+  }
+
+  .home-title {
+    font-size: 32px;
+  }
+
+  .home-input {
+    width: 100%;
+    margin: 0 0 15px 0;
+  }
+
+  .home-btn {
+    width: 100%;
+  }
+}

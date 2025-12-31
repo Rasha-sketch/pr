@@ -1,0 +1,62 @@
+.min-h-screen {
+  background: #f7f7f7;
+}
+
+section {
+  animation: fadeIn 0.4s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+form {
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 10px;
+  max-width: 430px;
+  margin: auto;
+  border: 1px solid #e3e3e3;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.06);
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d2d2d2;
+  border-radius: 8px;
+  font-size: 15px;
+  background: #fff;
+  transition: 0.2s ease;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: #4285f4;
+  box-shadow: 0 0 0 2px rgba(66,133,244,0.15);
+}
+
+button[type="submit"] {
+  width: 100%;
+  background: #4285f4;
+  color: white;
+  padding: 12px 0;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+button:hover {
+  background: #357ae8;
+}
+
+.text-green-600 {
+  color: #1aa260 !important;
+  font-weight: 500;
+}

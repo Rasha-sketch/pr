@@ -1,0 +1,149 @@
+/* NavBar.css */
+
+/* Basic navbar styling */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem 2rem;
+  background: linear-gradient(90deg, #4e54c8, #8f94fb);
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Logo styling on the left */
+.navbar h1 {
+  display: inline-block;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-left: 0.5rem;
+}
+
+/* Logo image */
+.nav-links img {
+  height: 40px;
+  width: auto;
+  margin-right: 0.5rem;
+  transition: transform 0.3s ease;
+}
+
+.nav-links img:hover {
+  transform: scale(1.1);
+}
+
+/* Links container */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Link styles */
+.nav-links a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.nav-links a::after {
+  content: '';
+  display: block;
+  height: 2px;
+  width: 0%;
+  background: #fff;
+  transition: 0.3s;
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+}
+.nav-logo {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #ffdfff;
+  transition: transform 0.3s;
+}
+
+.nav-logo:hover {
+  transform: scale(1.1);
+}
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+.nav-links a:hover {
+  color: #ffeb3b;
+}
+
+/* Hamburger menu */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.hamburger div {
+  width: 25px;
+  height: 3px;
+  background-color: #fff;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+/* Hamburger animation when menu open */
+.nav-links.active ~ .hamburger div:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+.nav-links.active ~ .hamburger div:nth-child(2) {
+  opacity: 0;
+}
+.nav-links.active ~ .hamburger div:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    left: -100%;
+    flex-direction: column;
+    background: linear-gradient(180deg, #4e54c8, #8f94fb);
+    width: 100%;
+    padding: 2rem 0;
+    text-align: center;
+    gap: 1rem;
+    transition: 0.3s ease-in-out;
+  }
+
+  .nav-links.active {
+    left: 0;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .nav-links img {
+    margin: 0 auto 1rem auto;
+  }
+}
+
+/* Optional: smooth scroll effect */
+html {
+  scroll-behavior: smooth;
+}
+.left-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
